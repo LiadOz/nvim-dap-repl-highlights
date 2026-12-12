@@ -102,7 +102,7 @@ function M.get_parser(bufnr, lang, opts)
     parsers[bufnr] = parser
   end
 
-  parsers[bufnr]:register_cbs(opts.buf_attach_cbs)
+  parsers[bufnr]:register_cbs(opts.buf_attach_cbs or {})
 
   return parsers[bufnr]
 end
